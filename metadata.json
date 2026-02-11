@@ -1,0 +1,7 @@
+{
+  "name": "FANÇONY Multifunções",
+  "description": "Aplicativo institucional e operacional para prestação de serviços e comércio geral. Soluções completas para empresas, residências e indústrias.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
